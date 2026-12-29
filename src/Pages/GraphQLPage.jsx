@@ -44,6 +44,10 @@ const GraphQLPage = () => {
                             <li>Multiple endpoints for same resources</li>
                         </ul>
                         <h6>GraphQL solves this by giving the client control over the data shape.</h6>
+
+                        <h6>
+                            We use GraphQL mainly to avoid over-fetching and under-fetching of data. With REST APIs, sometimes we need to call multiple endpoints to get related data, whereas GraphQL allows us to fetch all the required data in a single query.
+                        </h6>
                     </div>
 
                     <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
@@ -157,6 +161,122 @@ const GraphQLPage = () => {
                                 <li>Relay</li>
                                 <li>Hasura</li>
                             </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <hr className="bg-danger" />
+
+            <section className="container">
+                <div className="row">
+                    <div className="col-xl-12 col-lg-12 col-md-12 col-sm-12">
+                        <h5>How can we integrate GraphQL in React JS ?</h5>
+                        <h6> In React JS, we can integrate GraphQL using Apollo Client.</h6>
+                        <h6>
+                            First, we will install the Apollo Client and GraphQL packages then we need to configure Apollo Client with our GraphQL API endpoint and we need to wrap our application with ApolloProvider.
+                        </h6>
+                        <h6>
+                            Finally we can use hooks like useQuery to fetch data and useMutation to insert, update, or delete data.
+                        </h6>
+                    </div>
+                </div>
+
+                <hr className="bg-primary" />
+
+                <div className="row">
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <h5>Practical implementation </h5>
+                        <h6>Step 1: Install packages</h6>
+                        <h6>npm install @apollo/client graphql</h6>
+                        
+                        <hr/>
+                        <h6>Step 2: Configure Apollo Client</h6>
+                        <p>
+                            <img src={AppImages.GraphQL_5} alt={AppImages.GraphQL_5} className="img-fluid" />
+                        </p>
+                    </div>
+
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <h6>Step 3: Wrap React application</h6>
+                        <p>
+                            <img src={AppImages.GraphQL_6} alt={AppImages.GraphQL_6} className="img-fluid" />
+                        </p>
+                    </div>
+                </div>
+
+                <div className="row">
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <h6>Step 4: Fetch data using useQuery</h6>
+                        <h6>Part 1</h6>
+                        <p>
+                            <img src={AppImages.GraphQL_7} alt={AppImages.GraphQL_7} className="img-fluid" />
+                        </p>
+                    </div>
+
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <h6>&nbsp;</h6>
+                        <h6>Part 2</h6>
+                        <p>
+                            <img src={AppImages.GraphQL_8} alt={AppImages.GraphQL_8} className="img-fluid" />
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <hr className="bg-success" />
+
+            <section className="container">
+                <div className="row">
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <h5>What are Queries and Mutations? </h5>
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Query</th>
+                                    <th scope="col">Mutation</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Used to fetch data</td>
+                                    <td>Used to modify data</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Similar to GET in REST</td>
+                                    <td>Similar to POST, PUT, PATCH, DELETE</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Does not modify server data</td>
+                                    <td>Can create, update, or delete data</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h5>Query</h5>
+                        <p>
+                            <img src={AppImages.GraphQL_9} alt={AppImages.GraphQL_9} className="img-fluid" />
+                        </p>
+
+                        <h5>Mutation</h5>
+                        <p>
+                            <img src={AppImages.GraphQL_10} alt={AppImages.GraphQL_10} className="img-fluid" />
+                        </p>
+                    </div>
+
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <div className="alert alert-info">
+                            <h6>How do you pass authentication tokens in GraphQL requests?</h6>
+                            <p>
+                                We pass authentication tokens in GraphQL requests through HTTP headers, usually using the Authorization header with a Bearer token
+                            </p>
+
+                            <p>
+                                In Apollo Client, we can use setContext to attach the access token to every outgoing GraphQL request dynamically.
+                            </p>
                         </div>
                     </div>
                 </div>

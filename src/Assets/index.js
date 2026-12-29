@@ -88,6 +88,12 @@ const AppImages = {
     GraphQL_2: require('./Graph_QL_2.png'),
     GraphQL_3: require('./Graph_QL_3.png'),
     GraphQL_4: require('./Graph_QL_4.png'),
+    GraphQL_5: require('./Graph_QL_5.png'),
+    GraphQL_6: require('./Graph_QL_6.png'),
+    GraphQL_7: require('./Graph_QL_7.png'),
+    GraphQL_8: require('./Graph_QL_8.png'),
+    GraphQL_9: require('./Graph_QL_9.png'),
+    GraphQL_10: require('./Graph_QL_10.png'),
     Jenkins_1: require('./Jenkins_1.png'),
     React_18_to_19: require('./React_18_to_19.png')
 }
