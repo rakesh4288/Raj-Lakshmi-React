@@ -69,7 +69,7 @@ const DebouncingPage = () => {
                         </p>
 
                         <h6>
-                            There may be multiple usecase for using this technique But Most useful case is hen we are calling API on onChange event.
+                            There may be multiple usecases for using this technique But Most useful case is when we are calling API on onChange event.
                         </h6>
 
                         <p>Yes so this is one of the best use case for api calling.</p>

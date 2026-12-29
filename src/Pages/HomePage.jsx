@@ -100,7 +100,7 @@ const HomePage = () => {
 
                     <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
                         <h6>
-                            The current version of React is 19.0.0, which was released on December 5, 2024. React 19 is designed to improve the performance and efficiency, and to streamline the web development processes. <br /><br /> It's compatible with most existing React projects, but there are some changes and deprecated features that developers should be aware of.
+                            The current version of React is 19.3.1, which was released on October, 2026. React 19 is designed to improve the performance and efficiency, and to streamline the web development processes. <br /><br /> It's compatible with most existing React projects, but there are some changes and deprecated features that developers should be aware of.
                         </h6>
 
                         <h5>What is the stable version of React: <br />React 18 is the stable version which was released on March 29, 2022.</h5>
@@ -209,7 +209,7 @@ const HomePage = () => {
 
                             <ul>
                                 <li>
-                                    Code Spliting - We can divide the code in multiple parts By this wasy React bundle size can be a less and it will help to eady debug.
+                                    Code Spliting - We can divide the code in multiple parts By this way React bundle size can be a less and it can also help to easy debugging.
                                 </li>
 
                                 <li>
@@ -222,11 +222,11 @@ const HomePage = () => {
                                 </li>
 
                                 <li>
-                                    <Link to="/what-is-debouncing-and-throttling"> Debouncing & Throttling -</Link> We should also use Debouncing and Throttling for increasing the React Application performance. Debouncing is working with setTimeout function and Throttling is using setInterval function.
+                                    <Link to="/what-is-debouncing-and-throttling"> Debouncing & Throttling -</Link> We should also use the Debouncing and Throttling for increasing the React Application performance. Debouncing is working with setTimeout function and Throttling is using setInterval function.
                                 </li>
 
                                 <li>
-                                    <Link to="/data-virtualization-in-react">Data Virtualization - </Link> Data Virtualization is also helping for loading thousand and thousand records without delaying. It is helping to optimize the React App.
+                                    <Link to="/data-virtualization-in-react">Data Virtualization - </Link> Data Virtualization is also helping for loading thousand and thousand records without delaying. It is also helping to optimize the React App.
                                 </li>
                                 
                                 <li>

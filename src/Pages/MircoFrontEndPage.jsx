@@ -88,6 +88,32 @@ const MircoFrontEndPage = () => {
                         <iframe width="100%" height="400" src="https://www.youtube.com/embed/FGAcmMufzVU?si=M0wZA7ebkHk0ugqg" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
                     </div>
                 </div>
+
+                <br/><br/>
+                <div className="row">
+                    <div className="col-xl-12 col-lg-12 col-md-12 col-sm-12">
+                        <h5>Micro Frontend implementation using Module Federation</h5>
+                    </div>
+
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <p>
+                            <img src={AppImages.Module_Federation} alt={AppImages.Module_Federation} className="img-fluid" />
+                        </p>
+                        <h6>Step 3: Configure Host App (Main Application)</h6>
+                        <p>Now our Host App will consume the Product component from the Remote App.</p>
+                        <p>
+                            <img src={AppImages.Module_Federation_Host} alt={AppImages.Module_Federation_Host} className="img-fluid" />
+                        </p>
+                    </div>
+
+                    <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <h6>Step 2: Configure Product App (Remote Application)</h6>
+                        <p>The Product App will expose its Product component so another application can consume it. </p>
+                        <p>
+                            <img src={AppImages.Module_Federation_Exposes} alt={AppImages.Module_Federation_Exposes} className="img-fluid" />
+                        </p>
+                    </div>
+                </div>
             </section>
         </div>
     )
