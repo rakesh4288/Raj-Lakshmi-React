@@ -225,6 +225,7 @@ const InterviewSeries_3 = () => {
                             </p>
 
                             <p><b>One example of a popular CSR framework is React.</b></p>
+                            <p>React component that first shows <b>"Loading...",</b> then fetches the data from an API in the browser and then re-renders the UI with the result</p>
 
                             <h5>Advantages:</h5>
                             <ul>

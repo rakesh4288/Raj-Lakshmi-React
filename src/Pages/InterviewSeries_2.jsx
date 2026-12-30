@@ -23,7 +23,7 @@ const InterviewSeries_2 = () => {
                         <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
                             <h4>What is React Js and why it is better than other ?</h4>
                             <p>
-                                Just because of its Virtual DOM concept. React is using virtual DOM for updating the component. By using Virtual DOM the performance of React is increasing.
+                                Just because of its Virtual DOM concept. React is using virtual DOM for updating the component. By using Virtual DOM feature the performance of React is increasing.
                             </p>
                             <ul>
                                 <li>It's library for creating the UI components and its not a FRAMEWORK</li>
@@ -55,7 +55,7 @@ const InterviewSeries_2 = () => {
                             </p>
 
                             <p>
-                                In React JS, Babel is often used to transform the JSX syntax into the standard JavaScript, as browsers do not natively understand the JSX. Babel is also providing polyfills to emulate newer JavaScript features in older environments.
+                                In React JS, Babel is often used to transform the JSX syntax into the standard JavaScript, as browsers do not natively understand the JSX. Babel is also providing the polyfills to emulate newer JavaScript features in older environments.
                             </p>
                         </div>
 
@@ -103,7 +103,7 @@ const InterviewSeries_2 = () => {
                         <h5>What is the Pollyfill in react ?</h5>
                         <h6>
                             In React, a polyfill is a piece of code, typically written in JavaScript, that provides modern functionality to older web browsers or environments that do not natively support those features.
-                            React applications often taking the advantages modern JavaScript features like ES6, ES7, or beyond and browser APIs, which might not be available in all user environments, particularly older browsers like Internet Explorer. 
+                            React applications often taking the advantages of modern JavaScript features like ES6, ES7, or beyond and browser APIs, which might not be available in all user environments, particularly older browsers like Internet Explorer. 
                         </h6>
                     </div>
                 </div>
@@ -248,7 +248,7 @@ const InterviewSeries_2 = () => {
                         <div>
                             <h6>Explanation for right side screenshot:</h6> 
                             <p>
-                                In the above example, the StrictMode checks will be applicable only on Component2 and Component3 (as they the child components of React.StrictMode). Contrary to this, Component1 and Component4 will not have any checks.
+                                In this screenshot - the StrictMode checks will be applicable only on Component2 and Component3 (as they are bind with the child components of React.StrictMode). Contrary to this, Component1 and Component4 will not have any checks.
                             </p>
                         </div>
                     </div>

@@ -15,7 +15,6 @@ const React19Features = () => {
             <div className="container">
                 <div className="row">
                     <div className="col-xl-8 col-lg-8 col-md-8 col-sm-12">
-                        <h4>React 19 : New Features and Updates</h4>
                         <p>
                             Refrences: <br/>
                             <a href="https://www.freecodecamp.org/news/new-react-19-features-you-should-know-with-code-examples/" className="btn btn-success btn-sm" target="_blank" rel="noreferrer">
@@ -29,12 +28,11 @@ const React19Features = () => {
 
                         <h5>Core Performance & Architecture</h5>
                         <h6>
-                            <b> React Compiler:</b>
-                            React Compiler is the replacement of useMemo() and useCallback(), This is helpful for optimizing the component and and reducing the unnecessary re-renders.
+                            <b> React Compiler:</b> React Compiler is the replacement of useMemo() and useCallback(), This is helpful for optimizing the component and and reducing the unnecessary re-renders.
                         </h6>
 
                         <h6>
-                            <b>Activity:</b> In React 19 Activity is best feature I would say. Activity wrapper is used for handling the show & hide feature. This Show and Hide i mean toggling feature we were already doing earlier But Activity wrapper is providing one more thing. It prereserving the state also. So imagine while creating the tabs using Acitvity so your current state will not erase it will be same as it.
+                            <b>Activity:</b> In React 19 Activity is the best feature I would say. Activity wrapper is used for handling the show & hide feature. This Show and Hide i mean toggling feature we were already doing earlier But Activity wrapper is providing one more thing. It prereserving the state also. So imagine while creating the tabs using Acitvity so your current state will not erase it will be same as it.
                         </h6>
 
                         <hr className="bg-danger" />
@@ -42,23 +40,32 @@ const React19Features = () => {
                         <h5>New Hooks & API</h5>
 
                         <h6>
-                            <b>useTransition:</b>
-                            useTransition() hook is helping to handle the isPending status while calling the API, In React 18 we are handling the isPending status separately But in React 19 useTransition() hook providing the inbuilt method to handle the isPending status.
+                            <b>useTransition:</b> useTransition() hook is helping to handle the <b>isPending</b> status while calling the API, In React 18 we are handling the <b>isPending</b> status separately But in React 19 useTransition() hook providing the inbuilt method to handle the isPending status.
                         </h6>
 
                         <h6>
-                            <b>useOptimistic: </b> useOptimistic() hook is heping to provide the best user experience while communicating with API. When are you handling the API using useOptimistic() hook so this hook directly updating the UI for best user experience and and the same time API calling is running the behind the screens. so once API executed so whatever response is coming now this time response showing at the screen But till time useOptimistic() hook changed the UI.
+                            <b>useOptimistic: </b> useOptimistic() hook is heping to provide the best user experience while communicating with API. When are you handling the API using useOptimistic() hook so this hook directly updating the UI for best user experience and and the same time API calling is behind the screens. so once API executed so whatever response is coming now this time response showing at the screen But till time useOptimistic() hook changed the UI.
                         </h6>
 
                         <h6>useActionState</h6>
                         <h6>
-                            <b>New API - use():</b>
-                            use() hook is helping to handling the promise based requirement separately. Now earlier we were creating separate custom hook for handling such scenarios now in React 19 use() is providing by itself.
+                            <b>New API - use():</b> use() hook is helping to handling the promise based requirement separately. Now earlier we were creating separate custom hook for handling such scenarios But now in React 19 use() is providing by itself.
                         </h6>
                         <h6>useEffectEvent</h6>
                     </div>
 
                     <div className="col-xl-4 col-lg-4 col-md-4 col-sm-12">
+                        <div>
+                            <h6>React 19 Features:</h6>
+                            <ul>
+                                <li>React Compiler</li>
+                                <li>Activity</li>
+                                <li>useTransition Hook</li>
+                                <li>useOptimistic Hook</li>
+                                <li>use for API integration</li>
+                                <li>useEffectEvent</li>
+                            </ul>
+                        </div>
                         <div className="lightGreenBG img-thumbnail p-2">
                             <h6>How to update React 18 to React 19 ?</h6>
                             <p>
@@ -130,7 +137,7 @@ const React19Features = () => {
                         <div className="col-xl-12 col-lg-12 col-md-12 col-sm-12">
                             <h5>useOptimistic(): Enhancing User Experience</h5>
                             <p>
-                                For real-time applications, the useOptimistic() hook is helpful. Provides optimistic UI updates by allowing the UI to update immediately with the new state before the server confirms. It allows for optimistic updates, making your app feel snappy by updating the UI instantly and syncing with the server in the background.
+                                For real-time applications, the useOptimistic() hook is very helpful. Provides optimistic UI updates by allowing the UI to update immediately with the new state before the server confirms. It allows for optimistic updates, making your app feel snappy by updating the UI instantly and syncing with the server in the background.
                             </p>
 
                             <h6>How it works </h6>
@@ -197,7 +204,7 @@ const React19Features = () => {
                         <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
                             <h6>React Compiler:</h6>
                             <p>
-                                A new compiler that automatically optimizes the components, reducing the need for manual memo or useMemo hooks and improving performance. It autonomously manages component rendering for UI state changes, eliminating the need for manual state and UI updates.
+                                A new compiler that automatically optimizes the components and reducing the need for useMemo hooks and improving performance. It autonomously manages component rendering for UI state changes, eliminating the need for manual state and UI updates.
                             </p>
 
                             <h6>Key benefits:</h6>
@@ -262,6 +269,66 @@ const React19Features = () => {
                             <p>
                                 <img src={AppImages.React_19_Use_Activity_1} alt={AppImages.React_19_Use_Activity_1} className="img-fluid" />
                             </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="react-19-upgrade">
+                <div className="container alert alert-primary mb-4">
+                    <div className="row">
+                        <div className="col-xl-12 col-lg-12 col-md-12 col-sm-12">
+                            <h5>How to upgrade React 18 to React 19?</h5>
+                            <h6>
+                                First, I would check the existing React version and all third-party dependencies for React 19 compatibility.
+                                I would upgrade to React 18.3 first because it provides warnings about deprecated APIs.
+                            </h6>
+
+                            <h6>
+                                Then I would upgrade React and React DOM to version 19, update TypeScript definitions if applicable, and run the official migration codemods.
+
+                                Next, I would fix breaking changes, check the new JSX transform, and ensure all dependent libraries are compatible.
+                            </h6>
+
+                            <h6>
+                                Finally, I would perform unit testing, integration testing, regression testing, and validate the production build before deploying to production.
+                                I would prefer doing this incrementally rather than upgrading everything directly in production.
+                            </h6>
+                        </div>
+                    </div>
+
+                    <div className="row">
+                        <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                            <div className="alert alert-warning">
+                                <h6>Step 1: Check the existing application Before upgrading, I would:</h6>
+                                <ul> 
+                                    <li>Check the current React and React DOM versions.</li>
+                                    <li>Review package.json.</li>
+                                    <li>Identify third-party dependencies that might not support React 19.</li>
+                                    <li>Check whether we are using deprecated APIs.</li>
+                                </ul>
+
+                                <h6>Step 2: Upgrade React packages</h6>
+                                <p>npm install react@19 react-dom@19</p>
+
+                                <h6>Step 3: Update third-party libraries, Check compatibility of:</h6>
+                                <ul>
+                                    <li>React Router</li>
+                                    <li>Redux Toolkit</li>
+                                    <li>Material UI</li>
+                                    <li>Testing Library</li>
+                                    <li>Other UI and utility libraries</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                            <div className="alert alert-danger">
+                                <h6>Step 4: Run React 19 migration codemods, React provides codemods to automatically update several deprecated APIs.</h6>
+                                <p>
+                                    npx codemod@latest react/19/migration-recipe
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
