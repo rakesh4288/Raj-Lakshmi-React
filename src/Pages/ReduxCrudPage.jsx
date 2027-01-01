@@ -67,9 +67,9 @@ const ReduxCrudPage = () => {
                                                 <td>{student.studentPhone}</td>
                                                 <td>{student.city}</td>
                                                 <td align="center">
-                                                    <button className="btn btn-info btn-sm">
+                                                    {/* <button className="btn btn-info btn-sm">
                                                         <i className="bi bi-pencil-square" onClick={() => handleUpdate(student.id)}></i>
-                                                    </button>
+                                                    </button> */}
                                                     &nbsp;
                                                     <button className="btn btn-danger btn-sm">
                                                         <i className="bi bi-trash" onClick={() => handleDelete(student.id)}></i>

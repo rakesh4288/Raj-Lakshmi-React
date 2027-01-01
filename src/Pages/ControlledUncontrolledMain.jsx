@@ -43,7 +43,11 @@ const ControlledUncontrolledMain = () => {
                             <div className="alert alert-info">
                                 <h5>Controlled Component</h5>
                                 <p>
-                                Controlled Components are the components which is totaly handled by the react. while working with form element if you are using state for handling the input values so it is called the controlled component Because you are assigning the value to state and this is states controlled by the React Life Cycle Hook and its called while rendering the component.
+                                    Controlled Components are the components which is totaly handled by the react. while working with form element if you are using state for handling the input values so it is called the controlled component.
+                                </p>
+
+                                <p>
+                                    Because you are assigning the value to state variable and this states variable is controlled by the React Life Cycle Hook and its called while rendering the component.
                                 </p>
 
                                 <Controlled/> <br/>

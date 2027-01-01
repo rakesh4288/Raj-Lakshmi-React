@@ -8,7 +8,8 @@ const CounterAppUsingRedux = () => {
     // conuter is basically name of slice
 
     const dispatch = useDispatch(); 
-    // dispatch is just helping to go inside the store and finding the exact actio which we need to perform
+    // dispatch is just helping to go inside the store and finding the exact action which we need to perform
+    
     const incrementByOne = () => {
         dispatch(increment());
     }
@@ -33,7 +34,6 @@ const CounterAppUsingRedux = () => {
     
     return (
         <div>
-            <br/>
             <div>
                 <button className='btn btn-info btn-sm' onClick={incrementByOne}>Increment</button>
             </div>
@@ -45,7 +45,9 @@ const CounterAppUsingRedux = () => {
                 &nbsp; 
                 <button className='btn btn-success btn-sm' onClick={resetCounter}>Reset</button>
             </div>
+
             <br/>
+            
             <div>   
                 <input type='number' placeholder='Enter amount' value={amount} onChange={handleAmount} />
                 &nbsp;

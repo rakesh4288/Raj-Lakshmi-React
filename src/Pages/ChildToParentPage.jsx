@@ -56,7 +56,6 @@ const ChildToParentPage = () => {
                             </ul>
 
                             <div style={{width: '200px', height: '200px', border: '1px solid #ededed', background: `${newBgColor}`}}>
-
                             </div>
                         </div>
 
@@ -79,9 +78,9 @@ const ChildToParentPage = () => {
                 <div className="container">
                     <div className="row">
                         <div className="col-md-6">
-                            <h4>React js is bidirectional or unidirectional</h4>
+                            <h4>React JS is bidirectional or unidirectional</h4>
                             <p>
-                                React uses a unidirectional data flow, which means that data flows in one direction, from parent to child components. This is a structural best practice for React applications.
+                                React JS uses a unidirectional data flow, which means that data flows in one direction, from parent to child components. This is a structural best practice for React applications.
                             </p>
 
                             <div className="alert alert-warning">

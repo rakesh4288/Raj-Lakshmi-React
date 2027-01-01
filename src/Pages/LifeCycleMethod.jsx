@@ -8,7 +8,7 @@ const LifeCycleMethod = () => {
         // ComponentDidMount
         // While loading the component this hooks is executed 
         // This phase begins when a component is created and inserted into the DOM.
-    });
+    },[]);
 
     useEffect(() => {
         // ComponentDidUpdate

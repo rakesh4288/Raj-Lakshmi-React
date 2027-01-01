@@ -39,10 +39,10 @@ const UseContextInfo = () => {
 
             <h5>Here is some example for useContext:</h5>
             <ul>
-                <li>Global State</li>
-                <li>Themes</li>
-                <li>Services</li>
-                <li>User Setting</li>
+                <li><b>Authentication:</b> Share logged-in user information and authentication state.</li>
+                <li><b>Theme Management:</b> Share dark mode and light mode settings.</li>
+                <li><b>Language Management:</b> Share application language.</li>
+                <li><b>User Preferences:</b> Share common application settings.</li>
             </ul>
 
             <hr className="bg-primary"/>
@@ -77,6 +77,10 @@ const UseContextInfo = () => {
 
                     <p>
                         In this above screenshot we can easily understand its will be very difficult to handle and pass the props at very the deep level component. 
+                    </p>
+
+                    <p className="alert alert-danger">
+                        Remember one thing .Provider should be P is the capital letter
                     </p>
                 </div>
 

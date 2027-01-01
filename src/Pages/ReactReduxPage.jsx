@@ -37,11 +37,11 @@ const ReactReduxPage = () => {
                 <div className="row">
                     <div className="col-md-6">
                         <p>
-                            React Redux is a state management library. Redux is simply helps to manage the state of your entire application
+                            React Redux is a state management library. Redux is simply helps us to manage the state of our entire application.
                         </p>
 
                         <p>
-                            In the other words Redux is used to manage the data of the application by keeping the states in centralized store.
+                            In the other words Redux is used to manage the data of our application by keeping the states in centralized store.
                         </p>
 
                         <p>
@@ -81,9 +81,23 @@ const ReactReduxPage = () => {
                 <div className="row">
                     <div className="col-xl-6 col-lg-6 col-md-5 col-sm-12">
                         <ReduxConfiguration />
-                        <h6>
-                            Best tutorial for Setup: <Link to="https://whataboutcoding.com/redux-toolkit-tutorial/" target="_blank">https://whataboutcoding.com/redux-toolkit-tutorial/</Link> 
-                        </h6>
+                    </div>
+
+                    <div className="col-xl-6 col-lg-6 col-md-5 col-sm-12">
+                        <p>
+                            <img src={AppImages.useSelectorImg} alt='useSelectorImg' className='img-fluid' />
+                        </p>
+
+                        <div>
+                            <h5>What are the action in Redux ?</h5>
+                            <p>
+                                I would say in simple terms so Actions are the just messanger which is just dispatching to the reducer like what to do. Then reducer are taking the action and performing the operations and updating the state.
+                            </p>
+                            <p>
+                                Actions are the plain JavaScript objects that have a type field. As mentioned earlier,
+                                you can think of an action as an event that describes something that happened in the application.
+                            </p>
+                        </div>
 
                         <hr className="bg-primary"/>
                         <p>
@@ -99,23 +113,6 @@ const ReactReduxPage = () => {
 
                         <CounterAppUsingRedux initialState={0}/>
                     </div>
-
-                    <div className="col-xl-6 col-lg-6 col-md-5 col-sm-12">
-                        <p>
-                            <img src={AppImages.useSelectorImg} alt='useSelectorImg' className='img-fluid' />
-                        </p>
-
-                        <div>
-                            <h5>What are the action in Redux ?</h5>
-                            <p>
-                                I would say in simple terms so Actions are the just messagenger which is just dispatching to the reducer like what to do. Then reducer are taking the action and performing the operations and updating the state.
-                            </p>
-                            <p>
-                                Actions are the plain JavaScript objects that have a type field. As mentioned earlier,
-                                you can think of an action as an event that describes something that happened in the application.
-                            </p>
-                        </div>
-                    </div>
                 </div>
             </section>
 
@@ -125,7 +122,7 @@ const ReactReduxPage = () => {
                         <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
                             <h4 className="text-white">What are the Reducers in Redux ?</h4>
                             <p className="text-white">
-                                In a simple way - Reducers are a function which is helping to getting the updated states from the reducer function. Because in Redux we are stroing the states in a common file and this common states are serving to the across application.
+                                In a simple words - Reducers are a function which is helping to update the states. Because in Redux we are storing the states in a common file and this common states are serving to the across application.
                             </p> 
 
                             <p className="bg-warning p-2">
@@ -169,9 +166,9 @@ const ReactReduxPage = () => {
                         </div>
 
                         <div className="col-xl-6 col-lg-6 col-md-6 col-sm-12">
-                            <div className="text-white">
+                            <div className="alert alert-warning">
                                 <p>
-                                    useContext and Redux both are state management tools in React. The use of these two is totally based on the requirement. React JS by default providing the useContext where is Redux you need to install separately. 
+                                    useContext and Redux both are state management tools in React. The use of these two is totally based on the requirement. React JS by default providing the useContext But for Redux you need to install it separately. 
                                 </p>
 
                                 <p>
@@ -179,7 +176,7 @@ const ReactReduxPage = () => {
                                 </p>
 
                                 <p>
-                                    <b>Redux</b> is a more powerful library which is helping to managing the state. This is keeping the centralized state where any component can interact with centralized store and retrieve the latest states. <br/>
+                                    <b>Redux</b> is a more powerful library which is helping to managing the state across the appication. Redux keeps the centralized state where any component can interact with it and updates it according to requirement.<br/>
                                     This is more useful for complex state requirements in the applications.
                                 </p>
                             </div>

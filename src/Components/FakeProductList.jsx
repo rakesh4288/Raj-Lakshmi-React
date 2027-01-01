@@ -49,20 +49,20 @@ const FakeProduct = () => {
 
                     <tbody>
                         {gitUserData?.apiData.map((item, index) => {
-                                return (
-                                    <tr key={index}>
-                                        <td>{item.id}</td>
-                                        <td>{item.title}</td>
-                                        <td>{item.category}</td>
-                                        <td>{item.description}</td>
-                                        <td>{item.rating.rate}</td>
-                                        <td>{item.rating.count}</td>
-                                        <td>{item.price}</td>
-                                        <td>
-                                            <img src={item.image} alt={item.image} className="img-fluid" />
-                                        </td>
-                                    </tr>
-                                )
+                            return (
+                                <tr key={index}>
+                                    <td>{item.id}</td>
+                                    <td>{item.title}</td>
+                                    <td>{item.category}</td>
+                                    <td>{item.description}</td>
+                                    <td>{item.rating.rate}</td>
+                                    <td>{item.rating.count}</td>
+                                    <td>{item.price}</td>
+                                    <td>
+                                        <img src={item.image} alt={item.image} className="img-fluid" />
+                                    </td>
+                                </tr>
+                            )
                         })}
                     </tbody>
                 </table>

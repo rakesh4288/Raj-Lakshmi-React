@@ -159,7 +159,7 @@ const ReactBasicInfo = () => {
                             </h6>
 
                             <p>
-                                As you see here, we are attaching thr event on every list and list can be huge If we mapping with this to API response. So what we can do we can remove the event listner from here and add this event listner in a parent elementk so in this case parent element can take the advantges of bubble up and pass the information.
+                                As you see here, we are attaching the event on every list and list can be huge If we mapping with this to API response. So what we can do we can remove the event listner from here and add this event listner in a parent element so in this case parent element can take the advantges of bubble up and pass the information.
                             </p>
 
                             <h6>My Family Info</h6>
